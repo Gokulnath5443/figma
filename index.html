@@ -175,6 +175,7 @@
       gap: 54px;
     }
 
+
     .menu-btn {
       border-radius: 7px;
       height: 62px;
@@ -191,7 +192,11 @@
       background-color: #000000;
       color: #FFFFFF;
     }
-
+    .sign-btn:hover{
+      color: #000000;
+      background-color: #FFFFFF;
+      box-shadow: 1px 1px 7px rgb(158, 158, 158);
+    }
     /* banner section */
 
     .banner-container {
@@ -272,7 +277,11 @@
       color: #FFFFFF;
       margin-left: 119px;
     }
-
+    .shop-btn:hover{
+      color: #000000;
+      background-color: #FFFFFF;
+      box-shadow: 1px 1px 7px rgb(158, 158, 158);
+    }
     /* banner-img */
     .banner-img {
       width: 871px;
@@ -326,19 +335,33 @@
       margin-top: 69px;
       width: 411px;
       height: 57.97px;
+       display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
     }
 
     .title-text {
       font-family: "Poppins", sans-serif;
       font-weight: 900;
       font-size: 48px;
+       line-height: 50px;
+      letter-spacing: 6%;
+      position: absolute;
+      margin-right: 40px;
+     
     }
 
+
+
+
+.title-head-img{  
+  position: relative;
+}
 
     .cards-wrapper {
       display: flex;
       gap: 90px;
-      margin-top: 101.06px;
+      margin-top: 51.06px;
     }
 
 
@@ -472,17 +495,24 @@
     }
 
     .btn {
-      width: 265.62px;
-      height: 95.33px;
+      border-radius: 7px;
       margin-top: 99.98px;
-      border-radius: 8.14px;
-      background: #000;
-      color: #fff;
+      height: 82px;
+      width: 221px;
       border: none;
-
-      font-weight: bold;
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-style: normal;
+      font-size: 22px;
+      background-color: #000000;
+      color: #FFFFFF;
+      
     }
-
+    .btn:hover{
+      color: #000000;
+      background-color: #FFFFFF;
+      box-shadow: 1px 1px 7px rgb(158, 158, 158);
+    }
 
     /* footer */
 
@@ -613,10 +643,7 @@
       color: #FFFCF8;
       font-size: 32px;
       line-height: 35px;
-
     }
-
-
 
 
 .email-wrapper {
@@ -705,9 +732,199 @@
   width: 1720px;
   justify-content: space-between;
   height: 679px;
-  margin-top: 104.04px;
+  margin-top: 51.04px;
 
 }
+
+
+
+
+
+
+
+
+
+  :root {
+      --grey: #cfcfcf;
+      --yellow: #f6c90e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Full width wrapper */
+    .mobile-wrapper {
+      max-width: 1920px;
+      margin: auto;
+    }
+
+    /* Main section */
+    .Mobile {
+      width: 100%;
+      height: 900px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 150px;
+      position: relative;
+    }
+
+    /* Left content */
+    .download {
+      width: 45%;
+    }
+
+    .download h1 {
+      font-size: 48px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 900;
+      margin-bottom: 20px;
+    }
+
+    .download .p1 {
+       font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 1.6;
+      color: #7C7C7C;
+;
+      margin-bottom: 40px;
+    }
+
+    /* Store buttons */
+    .store-buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .store-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 22px;
+      background: #000;
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    .store-btn i {
+      font-size: 30px;
+    }
+
+    .store-btn small {
+      font-size: 11px;
+      display: block;
+    }
+
+    .store-btn span {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .play-logo {
+      height: 48px;
+    }
+
+    /* Right mobile area */
+    .mobile {
+      width: 45%;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Mobile image centered */
+    .mobile img {
+      width: 420px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+    }
+
+    /* Common circle style */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+    }
+
+    /* Small decorative circles */
+    .circle1 {
+      width: 20px;
+      height: 20px;
+      background: var(--grey);
+      top: 120px;
+      left: 60px;
+    }
+
+    .circle2 {
+      width: 30px;
+      height: 30px;
+      background: var(--yellow);
+      top: 80px;
+      right: 140px;
+    }
+
+    .circle3 {
+      width: 25px;
+      height: 25px;
+      background: var(--yellow);
+      bottom: 160px;
+      left: 40px;
+    }
+
+    .circle4 {
+      width: 15px;
+      height: 15px;
+      background: var(--grey);
+      bottom: 260px;
+      right: 160px;
+    }
+
+    /* Background rings – perfectly centered */
+    .circle5 {
+      width: 420px;
+      height: 420px;
+      border: 1px solid var(--grey);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: -1;
+    }
+
+    .circle6 {
+      width: 350px;
+      height: 350px;
+      border: 1px solid var(--grey);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: -1;
+    }
+
+    .circle7 {
+      width: 280px;
+      height: 280px;
+      border: 1px solid var(--grey);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: -1;
+    }
+
+
+
+
 
 
   </style>
@@ -778,8 +995,9 @@
     <div class="inner-wrapper">
 
       <div class="title-div">
-        <div class="title-text">NEW ARRIVALS</div>
+        <div class="title-text"></div>
       </div>
+      <div class="title-div"><div class="title-head-img"><img src="./Vector 9.png " alt=""></div><div class="title-text">NEW ARRIVALS</div></div>
 
       <div class="cards-wrapper">
 
@@ -857,6 +1075,37 @@
 
 
 
+
+<!-- voucher div -->
+ <div class="mobile-wrapper">
+    <div class="Mobile">
+      <!-- Left -->
+      <div class="download">
+        <h1>DOWNLOAD APP & GET VOUCHER!</h1>
+        <p class="p1">
+          Get 30% off for first transaction using Rondovision mobile app for now.
+        </p>
+
+        <div class="store-buttons">
+
+         <img src="./Frame 37.png" alt="">
+        </div>
+      </div>
+
+      <!-- Right -->
+      <div class="mobile">
+        <img src="./Mobile app.png" alt="Mobile App" />
+
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+        <div class="circle circle4"></div>
+        <div class="circle circle5"></div>
+        <div class="circle circle6"></div>
+        <div class="circle circle7"></div>
+      </div>
+    </div>
+  </div>
 
 
 
