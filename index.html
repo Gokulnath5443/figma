@@ -130,6 +130,7 @@
     body {
       height: max-content;
       width: 100%;
+      overflow-x: hidden;
 
     }
 
@@ -194,8 +195,8 @@
     }
     .sign-btn:hover{
       color: #000000;
-      background-color: #FFFFFF;
-      box-shadow: 1px 1px 7px rgb(158, 158, 158);
+      background-color: #E6C744;
+      box-shadow: 1px 1px 7px rgb(255, 255, 255);
     }
     /* banner section */
 
@@ -278,9 +279,9 @@
       margin-left: 119px;
     }
     .shop-btn:hover{
-      color: #000000;
-      background-color: #FFFFFF;
-      box-shadow: 1px 1px 7px rgb(158, 158, 158);
+       color: #000000;
+      background-color: #E6C744;
+      box-shadow: 1px 1px 7px rgb(255, 255, 255);
     }
     /* banner-img */
     .banner-img {
@@ -645,53 +646,44 @@
       line-height: 35px;
     }
 
+  /* Input */
+    .email-wrapper input {
+      flex: 1;
+      height: 87px;
+      width: 574px;
+      margin-top: 73px;
+      border: none;
+      outline: none;
+      font-size: 24px;
+      padding-left: 20px;
+      border-radius: 8px;
 
-.email-wrapper {
-  background: #e6c84f; 
-  padding: 10px;
-  display: flex;
-  align-items: center;
-  border-radius: 12px;
-  width: 420px;
-}
+    }
+
+    .email-wrapper input::placeholder {
+      color: #999;
+    }
+
+    /* Button */
+    .email-wrapper button {
+      height: 87px;
+      width: 204px;
+      margin-top: 71px;
+      border: none;
+      background: #000;
+      color: #fff;
+      font-size: 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .email-wrapper button:hover {
+      background: #333;
+    }
 
 
-.email-wrapper input {
-  flex: 1;
-  width: 574px;
-  height: 87px;
-  border: none;
-  outline: none;
- margin-top: 59px;
-  border-radius: 10px;
-  font-size: 24px;
-  padding-left: 20px;
-}
-
-
-.email-wrapper button {
-  height: 67px;
-  width: 161px;
-  margin-left: 310px;
-  padding: 0 22px;
-  border: none;
-  margin-top: 59px;
-  border-radius: 8px;
-  background: #000;
-  color: #fff;
-  font-weight: 600;
-  cursor: pointer;
-  position: absolute;
-}
-
-.email-wrapper button:hover {
-  background: #222;
-}
-
-.email-input{
-  position: relative;
-
-}
 .fav{
   width: 1920px;
 }
@@ -923,7 +915,9 @@
     }
 
 
-
+li:hover{
+  color: #FFFFFF;
+}
 
 
 
@@ -1130,10 +1124,10 @@
       <div>GET MONTHLY PROMO</div>
     </div>
     <div class="email-para">Type your email down below and be young wild generation</div>
-    <div class="email-wrapper">
-      <input class="email-input" type="email" placeholder="Add your email here">
-      <button>SEND</button>
-    </div>
+     <div class="email-wrapper">
+    <input type="email" placeholder="Enter your email">
+    <button>SEND</button>
+  </div>
   </div>
 
 
